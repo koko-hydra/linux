@@ -1,10 +1,5 @@
-// SPDX-License-Identifier: GPL-2.0+
 /*
- * RCU-based infrastructure for lightweight reader-writer locking
- *
- * Copyright (c) 2015, Red Hat, Inc.
- *
- * Author: Ivan Gridnev <koko.loko.939.ono@gmail.com>
+ * Upgrade author: Ivan Gridnev <koko.loko.939.ono@gmail.com>
  */
 
 #include <linux/rcu_sync.h>
